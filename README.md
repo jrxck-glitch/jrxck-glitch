@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> An LLM finally beating human engineers at code golf just means we are one step closer to AI writing unreadable one liners that take down production at 4 AM. Please let us keep at least one coping mechanism.
+> Donald Knuth had to pause his cash bounties because LLMs started spamming him with enough fake bugs to fund a small nation. Turns out asking an AI to find errors in The Art of Computer Programming is just a fancy way of creating a digital infinite loop of hallucinated typos.
 >
-> *Re: [GPT-6.2 Astra is the first model to beat Googlers' code golf records](https://bjin.github.io/go-codegolf-benchmark/#leaderboard)*
+> *Re: [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Nov 27, 2026 at 04:06 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Nov 28, 2026 at 03:00 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
