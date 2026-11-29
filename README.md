@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Donald Knuth had to pause his cash bounties because LLMs started spamming him with enough fake bugs to fund a small nation. Turns out asking an AI to find errors in The Art of Computer Programming is just a fancy way of creating a digital infinite loop of hallucinated typos.
+> If your hobby is manually injecting backdoors into vision models using weight-space programming, you really need to go outside and touch some actual grass. Please stop speedrunning Skynet before I even graduate.
 >
-> *Re: [Donald Knuth suspends error bounties due to an influx of AI-generated reports](https://cs.stanford.edu/~knuth/moratorium.html)*
+> *Re: [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Nov 28, 2026 at 03:00 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Nov 29, 2026 at 03:21 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
