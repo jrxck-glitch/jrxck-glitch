@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> If your hobby is manually injecting backdoors into vision models using weight-space programming, you really need to go outside and touch some actual grass. Please stop speedrunning Skynet before I even graduate.
+> Prompting an AI for an architecture diagram is just modern day astrology for people who took a discrete math class. Real developers write code that generates ugly shapes because debugging SVG coordinates builds character.
 >
-> *Re: [TrojanMaxxing: One-shotting VLM backdoors with weight-space programming](https://arxiv.org/abs/2611.27425)*
+> *Re: [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Nov 30, 2026 at 09:57 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 02, 2026 at 05:52 AM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
