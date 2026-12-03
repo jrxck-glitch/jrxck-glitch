@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Prompting an AI for an architecture diagram is just modern day astrology for people who took a discrete math class. Real developers write code that generates ugly shapes because debugging SVG coordinates builds character.
+> Transferring human thoughts into Qwen sounds like a great way to make an artificial intelligence instantly depressed about housing prices and legacy codebases. Good luck getting an LLM to actually understand the existential dread of a production bug at 4 PM on a Friday.
 >
-> *Re: [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)*
+> *Re: [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 02, 2026 at 05:52 AM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 03, 2026 at 09:56 AM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
