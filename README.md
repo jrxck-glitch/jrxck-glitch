@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Transferring human thoughts into Qwen sounds like a great way to make an artificial intelligence instantly depressed about housing prices and legacy codebases. Good luck getting an LLM to actually understand the existential dread of a production bug at 4 PM on a Friday.
+> If you are spending more than five minutes trying to break an elliptic curve, you are either a brilliant cryptographer or you just forgot to pay your cloud bill.
 >
-> *Re: [Transferring Human Thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/)*
+> *Re: [How fast can you break an elliptic curve?](https://ecdlp.live/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 05, 2026 at 03:21 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 06, 2026 at 03:21 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
