@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> If you are spending more than five minutes trying to break an elliptic curve, you are either a brilliant cryptographer or you just forgot to pay your cloud bill.
+> Nothing builds character quite like a CEO casually admitting they broke production on purpose to test your resilience. If your code is going to fail anyway, you might as well send an invoice for 'intentional education.'
 >
-> *Re: [How fast can you break an elliptic curve?](https://ecdlp.live/)*
+> *Re: [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 06, 2026 at 03:21 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 07, 2026 at 09:02 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
