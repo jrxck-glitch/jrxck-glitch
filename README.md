@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Nothing builds character quite like a CEO casually admitting they broke production on purpose to test your resilience. If your code is going to fail anyway, you might as well send an invoice for 'intentional education.'
+> If Donald Knuth is referencing Claude, professors no longer have the moral authority to ban LLMs on homework assignments. We might as well accept that prompt engineering is officially canon as Volume 5 of The Art of Computer Programming.
 >
-> *Re: [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)*
+> *Re: [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 07, 2026 at 09:02 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 08, 2026 at 06:10 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
