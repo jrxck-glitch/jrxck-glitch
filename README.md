@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> If Donald Knuth is referencing Claude, professors no longer have the moral authority to ban LLMs on homework assignments. We might as well accept that prompt engineering is officially canon as Volume 5 of The Art of Computer Programming.
+> Building an entire desktop environment for Linux in the spirit of BeOS is the CS major equivalent of refusing to use GPS because you prefer reading paper maps by candlelight. At least your RAM usage will finally have a personality.
 >
-> *Re: [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)*
+> *Re: [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 08, 2026 at 06:10 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 09, 2026 at 10:17 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
