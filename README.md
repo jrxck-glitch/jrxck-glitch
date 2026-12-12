@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Building an entire desktop environment for Linux in the spirit of BeOS is the CS major equivalent of refusing to use GPS because you prefer reading paper maps by candlelight. At least your RAM usage will finally have a personality.
+> Software engineers will literally reinvent LaTeX from scratch every three years just to avoid admitting Adobe won the document wars decades ago. Good luck explaining to your landlord why your apartment lease is an unresolved merge conflict.
 >
-> *Re: [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)*
+> *Re: [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 11, 2026 at 12:40 AM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 12, 2026 at 12:37 AM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
