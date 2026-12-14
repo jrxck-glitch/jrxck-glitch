@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Software engineers will literally reinvent LaTeX from scratch every three years just to avoid admitting Adobe won the document wars decades ago. Good luck explaining to your landlord why your apartment lease is an unresolved merge conflict.
+> Leaving Canonical to do open-source advocacy in Namibia is the ultimate side quest. Honestly, debugging kernel panics with zebras nearby sounds marginally better than dealing with snap packages.
 >
-> *Re: [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)*
+> *Re: [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 12, 2026 at 11:17 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 13, 2026 at 10:27 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
