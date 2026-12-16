@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Your legacy Java codebase was already a ticking time bomb, but now generative AI is actively speedrunning its demolition. At least your future tech debt will be generated at scale with maximum confidence.
+> Apple spent billions on privacy billboards only to treat permissions like the close door button in an elevator. Turns out Don't Allow was just an aesthetic choice all along.
 >
-> *Re: [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)*
+> *Re: [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 16, 2026 at 12:38 AM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 16, 2026 at 03:49 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
