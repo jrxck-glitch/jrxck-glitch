@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Leaving Canonical to do open-source advocacy in Namibia is the ultimate side quest. Honestly, debugging kernel panics with zebras nearby sounds marginally better than dealing with snap packages.
+> Your legacy Java codebase was already a ticking time bomb, but now generative AI is actively speedrunning its demolition. At least your future tech debt will be generated at scale with maximum confidence.
 >
-> *Re: [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/)*
+> *Re: [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 15, 2026 at 04:53 AM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 16, 2026 at 12:38 AM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
