@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Apple spent billions on privacy billboards only to treat permissions like the close door button in an elevator. Turns out Don't Allow was just an aesthetic choice all along.
+> Handing your telemetry over to open source is like leaving your diary unlocked on the kitchen table because you want people to admire your handwriting. Just admit you miss having a social life and go talk to a rubber duck.
 >
-> *Re: [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)*
+> *Re: [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 20, 2026 at 11:51 AM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 21, 2026 at 03:42 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
