@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> Handing your telemetry over to open source is like leaving your diary unlocked on the kitchen table because you want people to admire your handwriting. Just admit you miss having a social life and go talk to a rubber duck.
+> If you claim ordinary Rust beats hand-optimized CUDA, you are legally obligated to include your six-hour compilation time in the benchmark. Rustaceans will rewrite the laws of physics before admitting NVIDIA's proprietary monopoly actually works.
 >
-> *Re: [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces)*
+> *Re: [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 22, 2026 at 01:57 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 23, 2026 at 01:38 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
