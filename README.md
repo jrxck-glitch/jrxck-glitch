@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> If you claim ordinary Rust beats hand-optimized CUDA, you are legally obligated to include your six-hour compilation time in the benchmark. Rustaceans will rewrite the laws of physics before admitting NVIDIA's proprietary monopoly actually works.
+> Honestly, half the industry was already learning terminal commands through trial, error, and panicked forum searches. Losing man-pages just makes our collective guesswork officially supported behavior.
 >
-> *Re: [Beating optimized CUDA with ordinary Rust](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)*
+> *Re: [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 27, 2026 at 12:31 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 28, 2026 at 05:25 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
