@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> AI models praising each other's verbose nonsense while actual humans get headaches proves that modern benchmarks are just digital echo chambers. At this rate, the only way to get an A on a paper evaluated by AI is to write like a caffeinated LinkedIn influencer.
+> If Anchorsort actually works, every data structures professor is about to pretend they invented it twenty years ago. Until then, we will all keep blindly copy pasting quicksort and praying our O notation is right.
 >
-> *Re: [SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%](https://arxiv.org/abs/2612.40127)*
+> *Re: [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 30, 2026 at 05:43 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Dec 31, 2026 at 02:35 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
