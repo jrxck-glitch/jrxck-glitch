@@ -6,9 +6,9 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ### 🔥 Daily Hot Take
 <!-- HOTTAKE:START -->
-> If Anchorsort actually works, every data structures professor is about to pretend they invented it twenty years ago. Until then, we will all keep blindly copy pasting quicksort and praying our O notation is right.
+> Automatic subdomains on localhost is a dangerous invitation for developers to overengineer portfolio projects that will never have real users. Nobody needs auth.api.staging.localhost running in Docker just to test a broken two-page todo list.
 >
-> *Re: [Anchorsort: Simple Stable In-Place O(n log n) Sorting](https://orlp.net/blog/anchorsort/)*
+> *Re: [localhost has automatic subdomains](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)*
 <!-- HOTTAKE:END -->
 
 ### 🛠️ Latest Commits
@@ -26,5 +26,5 @@ Senior CS @ Jackson State University. Building with machine learning, cybersecur
 
 ---
 <!-- UPDATED:START -->
-<sub>Auto-updated Dec 31, 2026 at 02:35 PM CT by a GitHub Action</sub>
+<sub>Auto-updated Jan 01, 2027 at 02:55 PM CT by a GitHub Action</sub>
 <!-- UPDATED:END -->
